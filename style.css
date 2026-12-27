@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Exo+2:wght@300;500;800&display=swap');
+:root{--noir:#030611;--nuit:#091a32;--or:#d7b653;--clair:#ffe9a8;--argent:#c9d1de}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(var(--noir),var(--nuit) 50%,var(--noir));color:#eef1f7;font:1.05rem/1.7 'Exo 2',sans-serif;animation:entree .6s}
+body.sortie{opacity:0;transition:opacity .25s}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+h1,h2,h3,.marque{font-family:Orbitron,sans-serif;line-height:1.2}
+h1,h2{background:linear-gradient(100deg,#b58a28,var(--clair),#fff,var(--clair),#b58a28);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:reflet 7s linear infinite}
+h1{font-size:clamp(1.9rem,6vw,4.4rem);text-align:center}h2{font-size:clamp(1.4rem,4vw,2.2rem);margin-top:4rem}h3,dt,a{color:var(--or)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:.7rem 4%;background:rgba(3,6,17,.9);backdrop-filter:blur(12px);border-bottom:1px solid #d7b65366}
+.marque{display:flex;gap:.6rem;align-items:center;text-decoration:none;font-size:1rem;letter-spacing:.1em}.marque img{height:40px}
+nav{display:flex;flex-wrap:wrap;gap:1.4rem}nav a{color:var(--argent);text-decoration:none;border-bottom:2px solid transparent;transition:.25s}nav a:hover,nav a[aria-current]{color:var(--clair);border-color:var(--or);text-shadow:0 0 12px var(--or)}
+#menu{display:none;background:none;color:var(--or);border:1px solid var(--or);border-radius:30px;padding:.3rem 1rem;font:inherit}
+main{max-width:1100px;margin:auto;padding:1.5rem 5% 4rem}main>p{text-align:center;max-width:40rem;margin:1rem auto}
+.hero{margin:-1.5rem calc(50% - 50vw) 0;min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem 5%;background:radial-gradient(circle at 50% 30%,#d7b65326,transparent 45%),linear-gradient(#030611,#091a32)}
+.hero img{width:min(760px,100%);animation:apparait 1.6s ease-out both;-webkit-mask:radial-gradient(closest-side,#000 70%,transparent);mask:radial-gradient(closest-side,#000 70%,transparent)}
+.hero h1{margin:.5rem 0;font-size:clamp(1.5rem,4.5vw,3rem)}.hero p{animation:monte 1s .7s both}
+.vue{display:block;width:100%;border-radius:16px;border:1px solid #c9d1de44;box-shadow:0 20px 60px #000a}
+.bouton,.contour{display:inline-block;margin:.4rem;padding:.75rem 1.7rem;border-radius:6px;text-decoration:none;font-weight:800;transition:.25s}
+.bouton{background:linear-gradient(100deg,#c49a34,var(--clair),#c49a34);color:var(--nuit);box-shadow:0 0 18px #d7b65366}.contour{border:1px solid var(--argent);color:var(--argent)}
+.bouton:hover,.contour:hover{transform:translateY(-3px);box-shadow:0 0 34px #d7b653aa}
+.jeu{display:grid;grid-template-columns:1.4fr 1fr;background:#06102499;border:1px solid #d7b65355;border-radius:18px;overflow:hidden;transition:.35s}
+.jeu:hover{transform:scale(1.025);box-shadow:0 0 50px #d7b65355}.jeu>img{width:100%;height:100%;object-fit:cover;min-height:240px}.jeu>div{padding:1.8rem}
+.titre{font:900 1.8rem/1.1 Orbitron,sans-serif;color:var(--argent);letter-spacing:.14em;margin:0;text-shadow:0 0 18px #7cc4ff88}.titre small{display:block;font-size:.8rem;color:var(--or)}
+.statut{display:inline-block;border:1px solid var(--or);color:var(--clair);border-radius:4px;padding:0 .7rem;font-size:.85rem}
+ul,dl{background:#0b1d3d;border-radius:14px;padding:1.5rem 2.2rem}dd{margin:0 0 1rem}
+footer{text-align:center;padding:2.5rem 1rem;border-top:1px solid #d7b65366;color:var(--argent)}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.js .rv.vu{opacity:1;transform:none}.js .jeu.vu:hover{transform:scale(1.025)}
+@keyframes entree{from{opacity:0}}@keyframes monte{from{opacity:0;transform:translateY(20px)}}@keyframes apparait{from{opacity:0;transform:scale(.85);filter:blur(12px)}}@keyframes reflet{to{background-position:-250% 0}}
+@media(max-width:760px){.jeu{grid-template-columns:1fr}.hero{min-height:70vh}.js #menu{display:block}.js nav{display:none;width:100%;flex-direction:column;gap:.6rem}.js nav.ouvert{display:flex}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#fx{display:none}.js .rv{opacity:1;transform:none}}
