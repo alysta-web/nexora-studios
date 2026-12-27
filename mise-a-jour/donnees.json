@@ -1,0 +1,24 @@
+{
+ "contact": "nexora.studios.contacte@gmail.com",
+ "titre": "Créons de nouveaux mondes",
+ "accroche": "Studio de jeux vidéo français en cours de création.",
+ "studio": "NEXORA STUDIOS veut créer, développer et éditer des jeux vidéo, puis devenir une marque internationale du gaming.",
+ "jeux": [
+  {
+   "nom": "Echoes of Aether",
+   "statut": "En développement",
+   "type": "",
+   "prix": "",
+   "description": "Une aventure fantastique entre îles flottantes et cités anciennes.",
+   "image": "images/echoes-of-aether.png",
+   "lien": ""
+  }
+ ],
+ "annonces": [
+  {
+   "titre": "Le projet prend forme",
+   "texte": "L’identité de NEXORA STUDIOS et son premier jeu, Echoes of Aether, sont en préparation.",
+   "date": "2026-12-27"
+  }
+ ]
+}
